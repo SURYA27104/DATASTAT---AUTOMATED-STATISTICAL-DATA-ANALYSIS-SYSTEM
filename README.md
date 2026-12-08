@@ -51,6 +51,8 @@ DataStat/
 │   └── charts/
 └── README.md
 ```
+## ScreenShots
+<img src="./ScreenShots/DataStat.gif" ref="DataStat">
 
 ## 1. Start the backend (Windows PowerShell)
 
